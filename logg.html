@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Banking - Secure Financial Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     <link rel="stylesheet" href="styles/logggg.css">
+</head>
+<body>
+    
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-university"></i>
+                <span>NEXUS BANKING</span>
+            </div>
+            <center>
+            <nav>
+                
+                   <ul>
+                    <li><a href="main .html">Main Menu</a></li>
+                    <li><a href="nexus.html">Home</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about us.html">About Us</a></li>
+                    <li><a href="conact us.html">Contact</a></li>
+              
+                </ul>
+                </center>
+            </nav>
+            <div class="auth-buttons" id="auth-buttons">
+                <button class="btn btn-login" id="login-btn">login</button>
+                <button class="btn btn-register" id="register-btn">Register</button>
+            </div>
+            <div class="user-info" id="user-info" style="display: none;">
+                <i class="fas fa-user-circle"></i>
+                <span id="username-display">NEXUS</span>
+                <button class="btn btn-login" id="logout-btn" style="margin-left: 15px;">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <h1>Banking Made Simple & Secure</h1>
+            <p>Nexus Banking offers innovative financial solutions with top-notch security and user-friendly interfaces. Join millions who trust us with their financial needs.</p>
+            <div class="hero-buttons">
+                <button class="btn-hero btn-primary" id="open-account-btn">Open an Account</button>
+                <button class="btn-hero btn-secondary">Learn More</button>
+            </div>
+        </section>
+
+        <!-- Dashboard (Visible after login) -->
+        <section class="dashboard" id="dashboard">
+            <div class="dashboard-header">
+                <h2>Your Dashboard</h2>
+                <div class="current-date" id="current-date"></div>
+            </div>
+            
+            <div class="account-summary">
+                <div class="account-card">
+                    <h3>Primary Account</h3>
+                    <div class="account-balance" id="primary-balance">$5,250.75</div>
+                    <div class="account-number">**** **** **** 4582</div>
+                </div>
+                <div class="account-card">
+                    <h3>Savings Account</h3>
+                    <div class="account-balance" id="savings-balance">$12,480.50</div>
+                    <div class="account-number">**** **** **** 7391</div>
+                </div>
+                <div class="account-card">
+                    <h3>Credit Card</h3>
+                    <div class="account-balance">$2,350.00</div>
+                    <div class="account-number">**** **** **** 6247</div>
+                </div>
+            </div>
+            
+            <div class="quick-actions">
+                <div class="action-btn" data-operation="transfer">
+                    <i class="fas fa-exchange-alt"></i>
+                    <span>Transfer</span>
+                </div>
+                <div class="action-btn" data-operation="deposit">
+                    <i class="fas fa-arrow-down"></i>
+                    <span>Deposit</span>
+                </div>
+                <div class="action-btn" data-operation="withdraw">
+                    <i class="fas fa-arrow-up"></i>
+                    <span>Withdraw</span>
+                </div>
+                <div class="action-btn" data-operation="pay-bills">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    <span>Pay Bills</span>
+                </div>
+                <div class="action-btn" data-operation="e-wallet">
+                    <i class="fas fa-wallet"></i>
+                    <span>E-Wallet</span>
+                </div>
+                <div class="action-btn" data-operation="invest">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Invest</span>
+                </div>
+            </div>
+            
+            <div class="recent-transactions">
+                <h3>Recent Transactions</h3>
+                <div class="transaction-list" id="transaction-list">
+                    <!-- Transactions will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Login Form -->
+        <section class="login-container" id="login-form">
+            <h2>Login to Your Account</h2>
+            <form id="login-form-element">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" class="form-control" placeholder="Enter your username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" class="form-control" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn-login-form">Login</button>
+            </form>
+            <div class="form-footer">
+                <p>Don't have an account? <a href="#" id="show-register">Register here</a></p>
+            </div>
+        </section>
+
+        <!-- Registration Form -->
+        <section class="register-container" id="register-form">
+            <h2>Create New Account</h2>
+            <form id="register-form-element">
+                <div class="form-group">
+                    <label for="reg-username">Username</label>
+                    <input type="text" id="reg-username" class="form-control" placeholder="Choose a username" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email</label>
+                    <input type="email" id="reg-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Password</label>
+                    <input type="password" id="reg-password" class="form-control" placeholder="Create a password" required>
+                    <div class="password-strength" id="password-strength"></div>
+                </div>
+                <div class="form-group">
+                    <label for="reg-confirm-password">Confirm Password</label>
+                    <input type="password" id="reg-confirm-password" class="form-control" placeholder="Confirm your password" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-fullname">Full Name</label>
+                    <input type="text" id="reg-fullname" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                <button type="submit" class="btn-register-form">Create Account</button>
+            </form>
+            <div class="form-footer">
+                <p>Already have an account? <a href="#" id="show-login">Login here</a></p>
+            </div>
+        </section>
+
+        <!-- Banking Operations -->
+        <section class="operations" id="operations">
+            <h2 id="operation-title">Banking Operations</h2>
+            <div class="operation-tabs">
+                <button class="tab-btn active" data-tab="transfer">Transfer Money</button>
+                <button class="tab-btn" data-tab="deposit">Deposit Funds</button>
+                <button class="tab-btn" data-tab="withdraw">Withdraw Funds</button>
+                <button class="tab-btn" data-tab="e-wallet">E-Wallet</button>
+            </div>
+            
+            <div class="tab-content active" id="transfer-tab">
+                <form class="operation-form" id="transfer-form">
+                    <div class="form-group">
+                        <label for="from-account">From Account</label>
+                        <select id="from-account" class="form-control" required>
+                            <option value="">Select Account</option>
+                            <option value="primary">Primary Account (****4582)</option>
+                            <option value="savings">Savings Account (****7391)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="to-account">To Account</label>
+                        <input type="text" id="to-account" class="form-control" placeholder="Enter account number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="transfer-amount">Amount</label>
+                        <div class="amount-input">
+                            <span>$</span>
+                            <input type="number" id="transfer-amount" class="form-control" placeholder="0.00" min="1" step="0.01" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="transfer-notes">Notes (Optional)</label>
+                        <textarea id="transfer-notes" class="form-control" rows="3" placeholder="Add a note"></textarea>
+                    </div>
+                    <button type="submit" class="btn-operation">Transfer Money</button>
+                </form>
+            </div>
+            
+            <div class="tab-content" id="deposit-tab">
+                <form class="operation-form" id="deposit-form">
+                    <div class="form-group">
+                        <label for="deposit-account">To Account</label>
+                        <select id="deposit-account" class="form-control" required>
+                            <option value="">Select Account</option>
+                            <option value="primary">Primary Account (****4582)</option>
+                            <option value="savings">Savings Account (****7391)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="deposit-amount">Amount</label>
+                        <div class="amount-input">
+                            <span>$</span>
+                            <input type="number" id="deposit-amount" class="form-control" placeholder="0.00" min="1" step="0.01" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="deposit-method">Deposit Method</label>
+                        <select id="deposit-method" class="form-control" required>
+                            <option value="">Select Method</option>
+                            <option value="cash">Cash</option>
+                            <option value="check">Check</option>
+                            <option value="card">Card</option>
+                            <option value="transfer">Bank Transfer</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-operation">Deposit Funds</button>
+                </form>
+            </div>
+            
+            <div class="tab-content" id="withdraw-tab">
+                <form class="operation-form" id="withdraw-form">
+                    <div class="form-group">
+                        <label for="withdraw-account">From Account</label>
+                        <select id="withdraw-account" class="form-control" required>
+                            <option value="">Select Account</option>
+                            <option value="primary">Primary Account (****4582)</option>
+                            <option value="savings">Savings Account (****7391)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="withdraw-amount">Amount</label>
+                        <div class="amount-input">
+                            <span>$</span>
+                            <input type="number" id="withdraw-amount" class="form-control" placeholder="0.00" min="1" step="0.01" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="withdraw-method">Withdrawal Method</label>
+                        <select id="withdraw-method" class="form-control" required>
+                            <option value="">Select Method</option>
+                            <option value="atm">ATM</option>
+                            <option value="branch">Bank Branch</option>
+                            <option value="check">Check</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-operation">Withdraw Funds</button>
+                </form>
+            </div>
+            
+            <div class="tab-content" id="e-wallet-tab">
+                <div class="operation-form">
+                    <div class="account-card" style="margin-bottom: 20px;">
+                        <h3>Nexus E-Wallet</h3>
+                        <div class="account-balance" id="e-wallet-balance">$350.00</div>
+                        <div class="account-number">Connected to Primary Account</div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group" style="flex: 1;">
+                            <button class="btn-operation" style="width: 100%;" id="add-to-wallet">Add Money</button>
+                        </div>
+                        <div class="form-group" style="flex: 1;">
+                            <button class="btn-operation" style="width: 100%; background: var(--secondary); border: 1px solid var(--accent);" id="withdraw-from-wallet">Withdraw</button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="wallet-amount">Amount</label>
+                        <div class="amount-input">
+                            <span>$</span>
+                            <input type="number" id="wallet-amount" class="form-control" placeholder="0.00" min="1" step="0.01">
+                        </div>
+                    </div>
+                    
+                    <div class="recent-transactions" style="margin-top: 30px;">
+                        <h3>E-Wallet Transactions</h3>
+                        <div class="transaction-list" id="wallet-transactions">
+                            <!-- Wallet transactions will be populated by JavaScript -->
+                        </div>  
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+      
+        <div class="copyright">
+            <p>&copy; 2025 Nexus Banking. All rights reserved.</p>
+            <div class="developer-credit">Website crafted by TAKUDZWA ARIMENDA</div>
+        </div>
+    </footer>
+
+    <!-- Notification Element -->
+    <div class="notification" id="notification"></div>
+    <script src="styles/logggg.js"></script>
+
+   
+</body>
+</html>
+
+
+

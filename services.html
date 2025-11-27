@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Services - Nexus Banking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="styles/nexus.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-university"></i>
+                <span>Nexus Banking</span>
+            </div>
+            <nav>
+                <ul>
+                     <li><a href="main .html">Main Menu</a></li>
+                    <li><a href="nexus.html">Home</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="about us.html">About Us</a></li>
+                    <li><a href="conact us.html">Contact</a></li>
+                     <li><a href="logg.html">log in</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-login">Login</button>
+                <button class="btn btn-register">Open Account</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="services-hero">
+        <div class="container services-hero-content">
+            <h1>Comprehensive Banking Services</h1>
+            <p>Discover our wide range of financial solutions designed to meet all your banking needs</p>
+        </div>
+    </section>
+
+    <!-- Services Navigation -->
+    <section class="services-nav">
+        <div class="container services-nav-container">
+            <button class="nav-btn active" data-target="personal">
+                <i class="fas fa-user"></i> Personal Banking
+            </button>
+            <button class="nav-btn" data-target="business">
+                <i class="fas fa-briefcase"></i> Business Banking
+            </button>
+            <button class="nav-btn" data-target="loans">
+                <i class="fas fa-hand-holding-usd"></i> Loans & Credit
+            </button>
+            <button class="nav-btn" data-target="investment">
+                <i class="fas fa-chart-line"></i> Investments
+            </button>
+            <button class="nav-btn" data-target="digital">
+                <i class="fas fa-mobile-alt"></i> Digital Banking
+            </button>
+        </div>
+    </section>
+
+    <!-- Personal Banking -->
+    <section class="services-section" id="personal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Personal Banking</h2>
+                <p>Tailored financial solutions for your everyday needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Savings Accounts</h3>
+                    <p>Grow your savings with competitive interest rates and flexible terms.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> High-yield savings options</li>
+                        <li><i class="fas fa-check"></i> No monthly maintenance fees</li>
+                        <li><i class="fas fa-check"></i> Automatic savings plans</li>
+                        <li><i class="fas fa-check"></i> Round-up savings feature</li>
+                    </ul>
+                    <button class="btn-service">Learn More</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-money-check-alt"></i>
+                    </div>
+                    <h3>Checking Accounts</h3>
+                    <p>Everyday banking with premium benefits and no hidden fees.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> No minimum balance requirements</li>
+                        <li><i class="fas fa-check"></i> Free ATM withdrawals nationwide</li>
+                        <li><i class="fas fa-check"></i> Mobile check deposit</li>
+                        <li><i class="fas fa-check"></i> Overdraft protection</li>
+                    </ul>
+                    <button class="btn-service">Learn More</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Credit Cards</h3>
+                    <p>Rewards and benefits that match your lifestyle and spending.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Cashback on all purchases</li>
+                        <li><i class="fas fa-check"></i> Travel rewards and miles</li>
+                        <li><i class="fas fa-check"></i> Low introductory APR</li>
+                        <li><i class="fas fa-check"></i> Contactless payment technology</li>
+                    </ul>
+                    <button class="btn-service">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Account Comparison -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Account Comparison</h2>
+                <p>Find the perfect account for your financial needs</p>
+            </div>
+            <div class="comparison-table">
+                <div class="table-header">
+                    <h3>Choose Your Perfect Fit</h3>
+                    <p>Compare our account features and benefits</p>
+                </div>
+                <div class="table-content">
+                    <div class="comparison-row header">
+                        <div class="feature-name">Feature</div>
+                        <div class="feature-value">Basic</div>
+                        <div class="feature-value">Premium</div>
+                        <div class="feature-value">Elite</div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="feature-name">Monthly Fee</div>
+                        <div class="feature-value">$0</div>
+                        <div class="feature-value">$10</div>
+                        <div class="feature-value">$25</div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="feature-name">Interest Rate</div>
+                        <div class="feature-value">0.5%</div>
+                        <div class="feature-value">1.2%</div>
+                        <div class="feature-value">2.1%</div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="feature-name">ATM Fee Rebates</div>
+                        <div class="feature-value"><i class="fas fa-times"></i></div>
+                        <div class="feature-value"><i class="fas fa-check"></i></div>
+                        <div class="feature-value"><i class="fas fa-check"></i></div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="feature-name">Overdraft Protection</div>
+                        <div class="feature-value"><i class="fas fa-times"></i></div>
+                        <div class="feature-value"><i class="fas fa-check"></i></div>
+                        <div class="feature-value"><i class="fas fa-check"></i></div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="feature-name">Mobile Check Deposit</div>
+                        <div class="feature-value"><i class="fas fa-check"></i></div>
+                        <div class="fas fa-check feature-value"><i class="fas fa-check"></i></div>
+                        <div class="feature-value"><i class="fas fa-check"></i></div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="feature-name">Personal Financial Advisor</div>
+                        <div class="feature-value"><i class="fas fa-times"></i></div>
+                        <div class="feature-value"><i class="fas fa-times"></i></div>
+                        <div class="feature-value"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Banking -->
+    <section class="business-section" id="business">
+        <div class="container">
+            <div class="section-title">
+                <h2>Business Banking</h2>
+                <p>Powerful financial tools to grow your business</p>
+            </div>
+            <div class="business-content">
+                <div class="business-text">
+                    <h3>Solutions for Businesses of All Sizes</h3>
+                    <p>Whether you're a startup or an established enterprise, Nexus Banking offers comprehensive business banking solutions designed to help you manage cash flow, accept payments, and plan for growth.</p>
+                    <p>Our business accounts come with advanced features like multi-user access, expense categorization, and integrated payroll services to streamline your financial operations.</p>
+                    
+                    <div class="business-features">
+                        <div class="business-feature">
+                            <div class="business-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <div>
+                                <h4>Business Checking & Savings</h4>
+                                <p>Accounts designed specifically for business transactions with higher limits.</p>
+                            </div>
+                        </div>
+                        <div class="business-feature">
+                            <div class="business-icon">
+                                <i class="fas fa-credit-card"></i>
+                            </div>
+                            <div>
+                                <h4>Merchant Services</h4>
+                                <p>Accept payments online, in-store, or on-the-go with competitive rates.</p>
+                            </div>
+                        </div>
+                        <div class="business-feature">
+                            <div class="business-icon">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                            </div>
+                            <div>
+                                <h4>Payroll & HR Solutions</h4>
+                                <p>Streamlined payroll processing and employee management tools.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="business-visual">
+                    <div class="business-chart">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loans & Credit -->
+    <section class="loans-section" id="loans">
+        <div class="container">
+            <div class="section-title">
+                <h2>Loans & Credit</h2>
+                <p>Flexible financing options for your goals</p>
+            </div>
+            <div class="loan-cards">
+                <div class="loan-card">
+                    <div class="loan-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Mortgage Loans</h3>
+                    <div class="loan-rate">From 3.5% APR</div>
+                    <p>Finance your dream home with competitive rates and flexible terms.</p>
+                    <ul class="loan-features">
+                        <li><i class="fas fa-check"></i> Fixed and adjustable rates</li>
+                        <li><i class="fas fa-check"></i> Low down payment options</li>
+                        <li><i class="fas fa-check"></i> Fast approval process</li>
+                        <li><i class="fas fa-check"></i> Online application</li>
+                    </ul>
+                    <button class="btn-service">Apply Now</button>
+                </div>
+                <div class="loan-card">
+                    <div class="loan-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Auto Loans</h3>
+                    <div class="loan-rate">From 4.2% APR</div>
+                    <p>Get behind the wheel of your next vehicle with affordable financing.</p>
+                    <ul class="loan-features">
+                        <li><i class="fas fa-check"></i> New and used vehicles</li>
+                        <li><i class="fas fa-check"></i> Pre-approval available</li>
+                        <li><i class="fas fa-check"></i> Flexible repayment terms</li>
+                        <li><i class="fas fa-check"></i> Competitive rates</li>
+                    </ul>
+                    <button class="btn-service">Apply Now</button>
+                </div>
+                <div class="loan-card">
+                    <div class="loan-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Student Loans</h3>
+                    <div class="loan-rate">From 3.9% APR</div>
+                    <p>Invest in your education with flexible student loan options.</p>
+                    <ul class="loan-features">
+                        <li><i class="fas fa-check"></i> Undergraduate and graduate programs</li>
+                        <li><i class="fas fa-check"></i> Deferred payment options</li>
+                        <li><i class="fas fa-check"></i> Cosigner release available</li>
+                        <li><i class="fas fa-check"></i> Competitive fixed rates</li>
+                    </ul>
+                    <button class="btn-service">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Services -->
+    <section class="investment-section" id="investment">
+        <div class="container">
+            <div class="section-title">
+                <h2>Investment Services</h2>
+                <p>Grow your wealth with smart investment strategies</p>
+            </div>
+            <div class="investment-content">
+                <div class="investment-visual">
+                    <div class="investment-graphic">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                </div>
+                <div class="investment-text">
+                    <h3>Wealth Management & Investment Solutions</h3>
+                    <p>Our expert financial advisors will help you build a diversified portfolio aligned with your financial goals and risk tolerance.</p>
+                    <p>From retirement planning to college savings, we offer a wide range of investment products and advisory services to help you achieve your long-term financial objectives.</p>
+                    
+                    <div class="investment-options">
+                        <div class="investment-option">
+                            <div class="investment-icon">
+                                <i class="fas fa-retweet"></i>
+                            </div>
+                            <div>
+                                <h4>Robo-Advisory Services</h4>
+                                <p>Automated investment management with algorithm-based portfolio allocation.</p>
+                            </div>
+                        </div>
+                        <div class="investment-option">
+                            <div class="investment-icon">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div>
+                                <h4>Personal Financial Planning</h4>
+                                <p>One-on-one guidance from certified financial planners.</p>
+                            </div>
+                        </div>
+                        <div class="investment-option">
+                            <div class="investment-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div>
+                                <h4>Retirement Accounts</h4>
+                                <p>IRA, 401(k), and other tax-advantaged retirement savings options.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <p>Join millions of customers who trust Nexus Banking with their financial needs</p>
+            <a href="#" class="btn-cta">Open Your Account Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Nexus Banking</h3>
+                    <p>Transforming banking with innovation, security, and a splash of color. Your financial partner for a brighter future.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Personal Banking</a></li>
+                        <li><a href="#">Business Accounts</a></li>
+                        <li><a href="#">Loans & Mortgages</a></li>
+                        <li><a href="#">Investment Plans</a></li>
+                        <li><a href="#">International Banking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                          <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> TROYE  Street, SOUTH AFRICA, JOHANNESBURG</li>
+                        <li><i class="fas fa-phone"></i> +27 655 888 114 NEXUS-BANK</li>
+                        <li><i class="fas fa-envelope"></i> nexusbank@GMAIL.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-8PM, Sat: 10AM-4PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Nexus Banking. All rights reserved. | <a href="#" style="color: #bbb;">Privacy Policy</a> | <a href="#" style="color: #bbb;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+     <script src="styles/nexus.js"></script>
+</body>
+</html>

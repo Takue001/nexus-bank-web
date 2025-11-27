@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Nexus Banking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/nexus.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-university"></i>
+                <span>Nexus Banking</span>
+            </div>
+            <nav>
+                <ul>
+                      <li><a href="main .html">Main Menu</a></li>
+                    <li><a href="nexus.html">Home</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about us.html">About Us</a></li>
+                    <li><a href="conact us.html" class="active">Contact</a></li>
+                     <li><a href="logg.html">log in</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-login">Login</button>
+                <button class="btn btn-register">Open Account</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="container contact-hero-content">
+            <h1>Get In Touch</h1>
+            <p>We're here to help with all your banking needs. Reach out to us through any of the channels below.</p>
+        </div>
+    </section>
+
+    <!-- Contact Methods -->
+    <section class="contact-methods">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Methods</h2>
+                <p>Multiple ways to reach our customer support team</p>
+            </div>
+            <div class="methods-grid">
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Phone Support</h3>
+                    <p>Speak directly with our customer service representatives</p>
+                    <div class="contact-details">
+                        <div>
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (800) NEXUS-BANK</span>
+                        </div>
+                        <div>
+                            <i class="fas fa-clock"></i>
+                            <span>24/7 Customer Support</span>
+                        </div>
+                        <div>
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>+1 (800) 123-4567 (International)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Support</h3>
+                    <p>Send us an email and we'll respond within 24 hours</p>
+                    <div class="contact-details">
+                        <div>
+                            <i class="fas fa-envelope"></i>
+                            <span>support@nexusbank.com</span>
+                        </div>
+                        <div>
+                            <i class="fas fa-envelope"></i>
+                            <span>business@nexusbank.com</span>
+                        </div>
+                        <div>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@nexusbank.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Live Chat</h3>
+                    <p>Get instant help through our live chat service</p>
+                    <div class="contact-details">
+                        <div>
+                            <i class="fas fa-comment-dots"></i>
+                            <span>Available on our website and mobile app</span>
+                        </div>
+                        <div>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Fri: 6AM-10PM EST</span>
+                        </div>
+                        <div>
+                            <i class="fas fa-clock"></i>
+                            <span>Sat-Sun: 8AM-8PM EST</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Send Us a Message</h2>
+                <p>Fill out the form below and we'll get back to you as soon as possible</p>
+            </div>
+            <div class="contact-container">
+                <div class="form-container">
+                    <h3>Contact Form</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" class="form-control" required>
+                                <option value="">Select a subject</option>
+                                <option value="account">Account Inquiry</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="loan">Loan Application</option>
+                                <option value="card">Card Services</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" placeholder="Enter your message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Headquarters</h4>
+                            <p>123 Finance Street, New York, NY 10001, United States</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone Numbers</h4>
+                            <p>Main: +1 (800) NEXUS-BANK<br>International: +1 (800) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email Addresses</h4>
+                            <p>Support: support@nexusbank.com<br>Business: business@nexusbank.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Business Hours</h4>
+                            <p>Monday - Friday: 9:00 AM - 8:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branches Section -->
+    <section class="branches-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Branch Locations</h2>
+                <p>Visit us at any of our conveniently located branches</p>
+            </div>
+            <div class="branches-grid">
+                <div class="branch-card">
+                    <div class="branch-img">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="branch-info">
+                        <h3>New York Headquarters</h3>
+                        <div class="branch-address">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Finance Street, New York, NY 10001</span>
+                        </div>
+                        <div class="branch-hours">
+                            <h4>Opening Hours</h4>
+                            <ul class="hours-list">
+                                <li><span>Monday - Friday</span><span>9:00 AM - 6:00 PM</span></li>
+                                <li><span>Saturday</span><span>10:00 AM - 4:00 PM</span></li>
+                                <li><span>Sunday</span><span>Closed</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="branch-card">
+                    <div class="branch-img">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="branch-info">
+                        <h3>Los Angeles Branch</h3>
+                        <div class="branch-address">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>456 Business Avenue, Los Angeles, CA 90210</span>
+                        </div>
+                        <div class="branch-hours">
+                            <h4>Opening Hours</h4>
+                            <ul class="hours-list">
+                                <li><span>Monday - Friday</span><span>9:00 AM - 6:00 PM</span></li>
+                                <li><span>Saturday</span><span>10:00 AM - 3:00 PM</span></li>
+                                <li><span>Sunday</span><span>Closed</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="branch-card">
+                    <div class="branch-img">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="branch-info">
+                        <h3>Chicago Branch</h3>
+                        <div class="branch-address">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>789 Commerce Road, Chicago, IL 60601</span>
+                        </div>
+                        <div class="branch-hours">
+                            <h4>Opening Hours</h4>
+                            <ul class="hours-list">
+                                <li><span>Monday - Friday</span><span>9:00 AM - 5:30 PM</span></li>
+                                <li><span>Saturday</span><span>10:00 AM - 2:00 PM</span></li>
+                                <li><span>Sunday</span><span>Closed</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do I open an account with Nexus Banking?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can open an account online in just a few minutes by visiting our website and clicking on "Open Account". You'll need to provide some personal information and identification documents. Alternatively, you can visit any of our branches with your ID documents to open an account in person.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What should I do if I lose my debit card?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>If you lose your debit card, immediately call our 24/7 customer service at +1 (800) NEXUS-BANK to report it lost or stolen. We will block the card to prevent unauthorized use and arrange for a replacement card to be sent to you. You can also temporarily freeze your card through our mobile app if you think you've just misplaced it.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How can I reset my online banking password?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>To reset your online banking password, go to the login page and click on "Forgot Password". You'll be asked to verify your identity through email or SMS, after which you can create a new password. If you're having trouble, you can call our customer support team for assistance.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What are the fees for international transactions?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For international transactions, we charge a 1% foreign transaction fee on all purchases made in a foreign currency. ATM withdrawals outside our network may incur additional fees. However, our premium account holders enjoy waived foreign transaction fees. Please check our fee schedule on our website or contact customer service for detailed information.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do I apply for a loan?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can apply for a loan through our website, mobile app, or by visiting any branch. The online application takes about 10-15 minutes. You'll need to provide information about your income, employment, and the purpose of the loan. Once submitted, we typically provide a decision within 1-2 business days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Need Immediate Assistance?</h2>
+            <p>Our customer support team is available 24/7 to help with any banking inquiries or issues</p>
+            <a href="tel:+1800NEXUSBANK" class="btn-cta">Call Us Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Nexus Banking</h3>
+                    <p>Transforming banking with innovation, security, and a splash of color. Your financial partner for a brighter future.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="nexus.html">Home</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about us.html">About Us</a></li>
+                        <li><a href="conact us.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Personal Banking</a></li>
+                        <li><a href="#">Business Accounts</a></li>
+                        <li><a href="#">Loans & Mortgages</a></li>
+                        <li><a href="#">Investment Plans</a></li>
+                        <li><a href="#">International Banking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                          <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> TROYE  Street, SOUTH AFRICA, JOHANNESBURG</li>
+                        <li><i class="fas fa-phone"></i> +27 655 888 114 NEXUS-BANK</li>
+                        <li><i class="fas fa-envelope"></i> nexusbank@GMAIL.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-8PM, Sat: 10AM-4PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Nexus Banking. All rights reserved. | <a href="#" style="color: #bbb;">Privacy Policy</a> | <a href="#" style="color: #bbb;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+ <script src="styles/nexus.js"></script>
+   
+</body>
+</html>
